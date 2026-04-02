@@ -1,0 +1,19 @@
+[project]
+name = "dinner-talk"
+version = "0.1.0"
+description = "AI-powered interactive Indian family dinner experience"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "langchain",
+    "langchain-openai",
+    "langgraph",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
